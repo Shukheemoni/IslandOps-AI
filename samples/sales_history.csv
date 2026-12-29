@@ -1,0 +1,451 @@
+Date,Product,Units_Sold
+2026-10-01,Milk 2L,35
+2026-10-01,Bread,31
+2026-10-01,Eggs dozen,14
+2026-10-01,Bottled Water,14
+2026-10-01,Batteries AA pack,1
+2026-10-02,Milk 2L,36
+2026-10-02,Bread,29
+2026-10-02,Eggs dozen,24
+2026-10-02,Bottled Water,15
+2026-10-02,Batteries AA pack,4
+2026-10-03,Milk 2L,35
+2026-10-03,Bread,25
+2026-10-03,Eggs dozen,25
+2026-10-03,Bottled Water,21
+2026-10-03,Batteries AA pack,6
+2026-10-04,Milk 2L,41
+2026-10-04,Bread,26
+2026-10-04,Eggs dozen,30
+2026-10-04,Bottled Water,21
+2026-10-04,Batteries AA pack,3
+2026-10-05,Milk 2L,33
+2026-10-05,Bread,26
+2026-10-05,Eggs dozen,22
+2026-10-05,Bottled Water,16
+2026-10-05,Batteries AA pack,0
+2026-10-06,Milk 2L,29
+2026-10-06,Bread,24
+2026-10-06,Eggs dozen,16
+2026-10-06,Bottled Water,12
+2026-10-06,Batteries AA pack,6
+2026-10-07,Milk 2L,34
+2026-10-07,Bread,19
+2026-10-07,Eggs dozen,15
+2026-10-07,Bottled Water,14
+2026-10-07,Batteries AA pack,3
+2026-10-08,Milk 2L,39
+2026-10-08,Bread,29
+2026-10-08,Eggs dozen,19
+2026-10-08,Bottled Water,14
+2026-10-08,Batteries AA pack,2
+2026-10-09,Milk 2L,34
+2026-10-09,Bread,27
+2026-10-09,Eggs dozen,22
+2026-10-09,Bottled Water,14
+2026-10-09,Batteries AA pack,2
+2026-10-10,Milk 2L,28
+2026-10-10,Bread,33
+2026-10-10,Eggs dozen,26
+2026-10-10,Bottled Water,29
+2026-10-10,Batteries AA pack,3
+2026-10-11,Milk 2L,50
+2026-10-11,Bread,31
+2026-10-11,Eggs dozen,22
+2026-10-11,Bottled Water,18
+2026-10-11,Batteries AA pack,4
+2026-10-12,Milk 2L,33
+2026-10-12,Bread,27
+2026-10-12,Eggs dozen,24
+2026-10-12,Bottled Water,21
+2026-10-12,Batteries AA pack,0
+2026-10-13,Milk 2L,31
+2026-10-13,Bread,30
+2026-10-13,Eggs dozen,17
+2026-10-13,Bottled Water,10
+2026-10-13,Batteries AA pack,7
+2026-10-14,Milk 2L,35
+2026-10-14,Bread,23
+2026-10-14,Eggs dozen,23
+2026-10-14,Bottled Water,22
+2026-10-14,Batteries AA pack,2
+2026-10-15,Milk 2L,24
+2026-10-15,Bread,32
+2026-10-15,Eggs dozen,17
+2026-10-15,Bottled Water,10
+2026-10-15,Batteries AA pack,1
+2026-10-16,Milk 2L,33
+2026-10-16,Bread,25
+2026-10-16,Eggs dozen,21
+2026-10-16,Bottled Water,18
+2026-10-16,Batteries AA pack,2
+2026-10-17,Milk 2L,34
+2026-10-17,Bread,33
+2026-10-17,Eggs dozen,19
+2026-10-17,Bottled Water,18
+2026-10-17,Batteries AA pack,0
+2026-10-18,Milk 2L,29
+2026-10-18,Bread,37
+2026-10-18,Eggs dozen,25
+2026-10-18,Bottled Water,24
+2026-10-18,Batteries AA pack,5
+2026-10-19,Milk 2L,26
+2026-10-19,Bread,17
+2026-10-19,Eggs dozen,21
+2026-10-19,Bottled Water,19
+2026-10-19,Batteries AA pack,2
+2026-10-20,Milk 2L,26
+2026-10-20,Bread,18
+2026-10-20,Eggs dozen,11
+2026-10-20,Bottled Water,7
+2026-10-20,Batteries AA pack,3
+2026-10-21,Milk 2L,37
+2026-10-21,Bread,13
+2026-10-21,Eggs dozen,16
+2026-10-21,Bottled Water,16
+2026-10-21,Batteries AA pack,0
+2026-10-22,Milk 2L,28
+2026-10-22,Bread,27
+2026-10-22,Eggs dozen,14
+2026-10-22,Bottled Water,15
+2026-10-22,Batteries AA pack,3
+2026-10-23,Milk 2L,23
+2026-10-23,Bread,24
+2026-10-23,Eggs dozen,18
+2026-10-23,Bottled Water,13
+2026-10-23,Batteries AA pack,5
+2026-10-24,Milk 2L,38
+2026-10-24,Bread,34
+2026-10-24,Eggs dozen,25
+2026-10-24,Bottled Water,16
+2026-10-24,Batteries AA pack,3
+2026-10-25,Milk 2L,40
+2026-10-25,Bread,35
+2026-10-25,Eggs dozen,35
+2026-10-25,Bottled Water,29
+2026-10-25,Batteries AA pack,6
+2026-10-26,Milk 2L,32
+2026-10-26,Bread,26
+2026-10-26,Eggs dozen,19
+2026-10-26,Bottled Water,15
+2026-10-26,Batteries AA pack,2
+2026-10-27,Milk 2L,21
+2026-10-27,Bread,24
+2026-10-27,Eggs dozen,22
+2026-10-27,Bottled Water,12
+2026-10-27,Batteries AA pack,1
+2026-10-28,Milk 2L,29
+2026-10-28,Bread,29
+2026-10-28,Eggs dozen,20
+2026-10-28,Bottled Water,24
+2026-10-28,Batteries AA pack,3
+2026-10-29,Milk 2L,33
+2026-10-29,Bread,24
+2026-10-29,Eggs dozen,17
+2026-10-29,Bottled Water,14
+2026-10-29,Batteries AA pack,5
+2026-10-30,Milk 2L,36
+2026-10-30,Bread,27
+2026-10-30,Eggs dozen,27
+2026-10-30,Bottled Water,12
+2026-10-30,Batteries AA pack,4
+2026-10-31,Milk 2L,39
+2026-10-31,Bread,27
+2026-10-31,Eggs dozen,34
+2026-10-31,Bottled Water,21
+2026-10-31,Batteries AA pack,1
+2026-11-01,Milk 2L,29
+2026-11-01,Bread,35
+2026-11-01,Eggs dozen,31
+2026-11-01,Bottled Water,22
+2026-11-01,Batteries AA pack,4
+2026-11-02,Milk 2L,32
+2026-11-02,Bread,32
+2026-11-02,Eggs dozen,15
+2026-11-02,Bottled Water,14
+2026-11-02,Batteries AA pack,4
+2026-11-03,Milk 2L,31
+2026-11-03,Bread,19
+2026-11-03,Eggs dozen,19
+2026-11-03,Bottled Water,10
+2026-11-03,Batteries AA pack,2
+2026-11-04,Milk 2L,32
+2026-11-04,Bread,24
+2026-11-04,Eggs dozen,16
+2026-11-04,Bottled Water,13
+2026-11-04,Batteries AA pack,2
+2026-11-05,Milk 2L,31
+2026-11-05,Bread,28
+2026-11-05,Eggs dozen,22
+2026-11-05,Bottled Water,19
+2026-11-05,Batteries AA pack,4
+2026-11-06,Milk 2L,30
+2026-11-06,Bread,30
+2026-11-06,Eggs dozen,25
+2026-11-06,Bottled Water,9
+2026-11-06,Batteries AA pack,1
+2026-11-07,Milk 2L,33
+2026-11-07,Bread,25
+2026-11-07,Eggs dozen,29
+2026-11-07,Bottled Water,17
+2026-11-07,Batteries AA pack,5
+2026-11-08,Milk 2L,34
+2026-11-08,Bread,35
+2026-11-08,Eggs dozen,27
+2026-11-08,Bottled Water,15
+2026-11-08,Batteries AA pack,2
+2026-11-09,Milk 2L,23
+2026-11-09,Bread,23
+2026-11-09,Eggs dozen,24
+2026-11-09,Bottled Water,15
+2026-11-09,Batteries AA pack,2
+2026-11-10,Milk 2L,25
+2026-11-10,Bread,25
+2026-11-10,Eggs dozen,20
+2026-11-10,Bottled Water,12
+2026-11-10,Batteries AA pack,4
+2026-11-11,Milk 2L,28
+2026-11-11,Bread,22
+2026-11-11,Eggs dozen,20
+2026-11-11,Bottled Water,20
+2026-11-11,Batteries AA pack,5
+2026-11-12,Milk 2L,22
+2026-11-12,Bread,33
+2026-11-12,Eggs dozen,15
+2026-11-12,Bottled Water,11
+2026-11-12,Batteries AA pack,4
+2026-11-13,Milk 2L,26
+2026-11-13,Bread,27
+2026-11-13,Eggs dozen,14
+2026-11-13,Bottled Water,14
+2026-11-13,Batteries AA pack,6
+2026-11-14,Milk 2L,29
+2026-11-14,Bread,36
+2026-11-14,Eggs dozen,30
+2026-11-14,Bottled Water,19
+2026-11-14,Batteries AA pack,3
+2026-11-15,Milk 2L,24
+2026-11-15,Bread,34
+2026-11-15,Eggs dozen,14
+2026-11-15,Bottled Water,20
+2026-11-15,Batteries AA pack,0
+2026-11-16,Milk 2L,30
+2026-11-16,Bread,32
+2026-11-16,Eggs dozen,16
+2026-11-16,Bottled Water,13
+2026-11-16,Batteries AA pack,3
+2026-11-17,Milk 2L,38
+2026-11-17,Bread,17
+2026-11-17,Eggs dozen,23
+2026-11-17,Bottled Water,14
+2026-11-17,Batteries AA pack,6
+2026-11-18,Milk 2L,23
+2026-11-18,Bread,15
+2026-11-18,Eggs dozen,22
+2026-11-18,Bottled Water,18
+2026-11-18,Batteries AA pack,3
+2026-11-19,Milk 2L,39
+2026-11-19,Bread,29
+2026-11-19,Eggs dozen,22
+2026-11-19,Bottled Water,12
+2026-11-19,Batteries AA pack,2
+2026-11-20,Milk 2L,31
+2026-11-20,Bread,30
+2026-11-20,Eggs dozen,22
+2026-11-20,Bottled Water,11
+2026-11-20,Batteries AA pack,3
+2026-11-21,Milk 2L,36
+2026-11-21,Bread,45
+2026-11-21,Eggs dozen,12
+2026-11-21,Bottled Water,10
+2026-11-21,Batteries AA pack,2
+2026-11-22,Milk 2L,29
+2026-11-22,Bread,20
+2026-11-22,Eggs dozen,20
+2026-11-22,Bottled Water,17
+2026-11-22,Batteries AA pack,0
+2026-11-23,Milk 2L,30
+2026-11-23,Bread,24
+2026-11-23,Eggs dozen,25
+2026-11-23,Bottled Water,13
+2026-11-23,Batteries AA pack,3
+2026-11-24,Milk 2L,40
+2026-11-24,Bread,24
+2026-11-24,Eggs dozen,15
+2026-11-24,Bottled Water,4
+2026-11-24,Batteries AA pack,4
+2026-11-25,Milk 2L,32
+2026-11-25,Bread,24
+2026-11-25,Eggs dozen,25
+2026-11-25,Bottled Water,19
+2026-11-25,Batteries AA pack,2
+2026-11-26,Milk 2L,20
+2026-11-26,Bread,23
+2026-11-26,Eggs dozen,15
+2026-11-26,Bottled Water,17
+2026-11-26,Batteries AA pack,3
+2026-11-27,Milk 2L,23
+2026-11-27,Bread,19
+2026-11-27,Eggs dozen,21
+2026-11-27,Bottled Water,15
+2026-11-27,Batteries AA pack,1
+2026-11-28,Milk 2L,62
+2026-11-28,Bread,53
+2026-11-28,Eggs dozen,35
+2026-11-28,Bottled Water,26
+2026-11-28,Batteries AA pack,9
+2026-11-29,Milk 2L,67
+2026-11-29,Bread,48
+2026-11-29,Eggs dozen,49
+2026-11-29,Bottled Water,33
+2026-11-29,Batteries AA pack,7
+2026-11-30,Milk 2L,57
+2026-11-30,Bread,40
+2026-11-30,Eggs dozen,36
+2026-11-30,Bottled Water,25
+2026-11-30,Batteries AA pack,6
+2026-12-01,Milk 2L,28
+2026-12-01,Bread,27
+2026-12-01,Eggs dozen,19
+2026-12-01,Bottled Water,22
+2026-12-01,Batteries AA pack,2
+2026-12-02,Milk 2L,23
+2026-12-02,Bread,28
+2026-12-02,Eggs dozen,30
+2026-12-02,Bottled Water,9
+2026-12-02,Batteries AA pack,2
+2026-12-03,Milk 2L,24
+2026-12-03,Bread,24
+2026-12-03,Eggs dozen,31
+2026-12-03,Bottled Water,15
+2026-12-03,Batteries AA pack,4
+2026-12-04,Milk 2L,43
+2026-12-04,Bread,19
+2026-12-04,Eggs dozen,21
+2026-12-04,Bottled Water,20
+2026-12-04,Batteries AA pack,2
+2026-12-05,Milk 2L,39
+2026-12-05,Bread,28
+2026-12-05,Eggs dozen,24
+2026-12-05,Bottled Water,22
+2026-12-05,Batteries AA pack,3
+2026-12-06,Milk 2L,33
+2026-12-06,Bread,25
+2026-12-06,Eggs dozen,24
+2026-12-06,Bottled Water,25
+2026-12-06,Batteries AA pack,3
+2026-12-07,Milk 2L,35
+2026-12-07,Bread,25
+2026-12-07,Eggs dozen,20
+2026-12-07,Bottled Water,10
+2026-12-07,Batteries AA pack,4
+2026-12-08,Milk 2L,25
+2026-12-08,Bread,33
+2026-12-08,Eggs dozen,21
+2026-12-08,Bottled Water,14
+2026-12-08,Batteries AA pack,5
+2026-12-09,Milk 2L,39
+2026-12-09,Bread,14
+2026-12-09,Eggs dozen,24
+2026-12-09,Bottled Water,14
+2026-12-09,Batteries AA pack,0
+2026-12-10,Milk 2L,19
+2026-12-10,Bread,18
+2026-12-10,Eggs dozen,22
+2026-12-10,Bottled Water,22
+2026-12-10,Batteries AA pack,6
+2026-12-11,Milk 2L,24
+2026-12-11,Bread,31
+2026-12-11,Eggs dozen,19
+2026-12-11,Bottled Water,15
+2026-12-11,Batteries AA pack,4
+2026-12-12,Milk 2L,39
+2026-12-12,Bread,31
+2026-12-12,Eggs dozen,24
+2026-12-12,Bottled Water,17
+2026-12-12,Batteries AA pack,2
+2026-12-13,Milk 2L,41
+2026-12-13,Bread,34
+2026-12-13,Eggs dozen,22
+2026-12-13,Bottled Water,15
+2026-12-13,Batteries AA pack,2
+2026-12-14,Milk 2L,26
+2026-12-14,Bread,33
+2026-12-14,Eggs dozen,20
+2026-12-14,Bottled Water,24
+2026-12-14,Batteries AA pack,4
+2026-12-15,Milk 2L,33
+2026-12-15,Bread,23
+2026-12-15,Eggs dozen,21
+2026-12-15,Bottled Water,22
+2026-12-15,Batteries AA pack,4
+2026-12-16,Milk 2L,26
+2026-12-16,Bread,29
+2026-12-16,Eggs dozen,20
+2026-12-16,Bottled Water,12
+2026-12-16,Batteries AA pack,2
+2026-12-17,Milk 2L,28
+2026-12-17,Bread,19
+2026-12-17,Eggs dozen,18
+2026-12-17,Bottled Water,19
+2026-12-17,Batteries AA pack,2
+2026-12-18,Milk 2L,23
+2026-12-18,Bread,19
+2026-12-18,Eggs dozen,17
+2026-12-18,Bottled Water,17
+2026-12-18,Batteries AA pack,3
+2026-12-19,Milk 2L,37
+2026-12-19,Bread,22
+2026-12-19,Eggs dozen,24
+2026-12-19,Bottled Water,17
+2026-12-19,Batteries AA pack,8
+2026-12-20,Milk 2L,46
+2026-12-20,Bread,25
+2026-12-20,Eggs dozen,15
+2026-12-20,Bottled Water,23
+2026-12-20,Batteries AA pack,3
+2026-12-21,Milk 2L,31
+2026-12-21,Bread,17
+2026-12-21,Eggs dozen,23
+2026-12-21,Bottled Water,18
+2026-12-21,Batteries AA pack,3
+2026-12-22,Milk 2L,25
+2026-12-22,Bread,18
+2026-12-22,Eggs dozen,15
+2026-12-22,Bottled Water,19
+2026-12-22,Batteries AA pack,3
+2026-12-23,Milk 2L,28
+2026-12-23,Bread,20
+2026-12-23,Eggs dozen,22
+2026-12-23,Bottled Water,18
+2026-12-23,Batteries AA pack,3
+2026-12-24,Milk 2L,18
+2026-12-24,Bread,25
+2026-12-24,Eggs dozen,19
+2026-12-24,Bottled Water,19
+2026-12-24,Batteries AA pack,3
+2026-12-25,Milk 2L,31
+2026-12-25,Bread,15
+2026-12-25,Eggs dozen,16
+2026-12-25,Bottled Water,17
+2026-12-25,Batteries AA pack,4
+2026-12-26,Milk 2L,32
+2026-12-26,Bread,26
+2026-12-26,Eggs dozen,20
+2026-12-26,Bottled Water,15
+2026-12-26,Batteries AA pack,2
+2026-12-27,Milk 2L,34
+2026-12-27,Bread,19
+2026-12-27,Eggs dozen,21
+2026-12-27,Bottled Water,15
+2026-12-27,Batteries AA pack,2
+2026-12-28,Milk 2L,22
+2026-12-28,Bread,13
+2026-12-28,Eggs dozen,18
+2026-12-28,Bottled Water,16
+2026-12-28,Batteries AA pack,3
+2026-12-29,Milk 2L,28
+2026-12-29,Bread,18
+2026-12-29,Eggs dozen,15
+2026-12-29,Bottled Water,20
+2026-12-29,Batteries AA pack,3
